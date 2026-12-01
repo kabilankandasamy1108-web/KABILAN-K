@@ -1,0 +1,10 @@
+{
+  "backend_passed": 13,
+  "backend_total": 13,
+  "frontend_passed": 5,
+  "frontend_total": 5,
+  "total_passed": 18,
+  "total_tests": 18,
+  "status": "passed",
+  "source_label": "Verified test output"
+}
